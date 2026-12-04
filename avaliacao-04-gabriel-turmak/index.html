@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BeatLab — landing page temática de bateria instrumental, com kits, aulas e experiência interativa.">
+  <title>BeatLab | Bateria Instrumental</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="logo" href="#inicio" aria-label="BeatLab início">
+        <span class="logo-mark">🥁</span>
+        <span>Beat<span>Lab</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#kits">Kits</a></li>
+        <li><a href="#aulas">Aulas</a></li>
+        <li><a href="#experimente">Experimente</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <button class="cart-button" id="cartButton" aria-label="Abrir carrinho">
+        🛒 <span id="cartCount">0</span>
+      </button>
+    <button id="openLogin" class="login-nav-btn">🔐 Login</button></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">BATIDAS • RITMO • PERFORMANCE</p>
+          <h1>Seu ritmo.<br><span>Seu som.</span><br>Sua bateria.</h1>
+          <p class="hero-text">
+            Descubra uma experiência de bateria instrumental feita para quem quer
+            aprender, praticar e sentir cada batida.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#experimente">Experimentar agora</a>
+            <a class="btn btn-ghost" href="#kits">Conhecer os kits</a>
+          </div>
+          <div class="hero-stats" aria-label="Destaques">
+            <div><strong>120+</strong><span>ritmos</span></div>
+            <div><strong>40</strong><span>batidas guiadas</span></div>
+            <div><strong>4</strong><span>níveis</span></div>
+          </div>
+        </div>
+
+        <div class="drum-stage" aria-label="Ilustração de uma bateria">
+          <div class="spotlight"></div>
+          <div class="cymbal cymbal-left">RIDE</div>
+          <div class="cymbal cymbal-right">CRASH</div>
+          <div class="tom tom-one"></div>
+          <div class="tom tom-two"></div>
+          <div class="snare"></div>
+          <div class="kick"><span>BEAT</span></div>
+          <div class="pedal"></div>
+          <div class="stand stand-one"></div>
+          <div class="stand stand-two"></div>
+          <div class="drum-label">BEATLAB</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kits">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ESCOLHA SEU SETUP</p>
+            <h2>Kits para cada <span>batida</span></h2>
+          </div>
+          <p>Produtos e experiências pensados para diferentes estilos e níveis.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="product-card">
+            <div class="product-art art-acoustic"><span>🥁</span></div>
+            <div class="card-body">
+              <span class="tag">Mais escolhido</span>
+              <h3>Kit Acoustic Pro</h3>
+              <p>Setup completo para rock, pop e performance ao vivo.</p>
+              <div class="card-bottom">
+                <strong>R$ 2.499</strong>
+                <button class="small-btn add-cart" data-product="Kit Acoustic Pro" data-price="2499">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-art art-electronic"><span>🎧</span></div>
+            <div class="card-body">
+              <span class="tag tag-blue">Tecnologia</span>
+              <h3>Kit Electronic Beat</h3>
+              <p>Prática silenciosa, pads responsivos e sons digitais.</p>
+              <div class="card-bottom">
+                <strong>R$ 1.899</strong>
+                <button class="small-btn add-cart" data-product="Kit Electronic Beat" data-price="1899">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-art art-studio"><span>🎵</span></div>
+            <div class="card-body">
+              <span class="tag tag-purple">Estúdio</span>
+              <h3>Kit Studio Session</h3>
+              <p>Configuração versátil para gravação e criação de grooves.</p>
+              <div class="card-bottom">
+                <strong>R$ 2.999</strong>
+                <button class="small-btn add-cart" data-product="Kit Studio Session" data-price="2999">Adicionar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="aulas">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">APRENDA NO SEU RITMO</p>
+          <h2>Aulas que transformam <span>batidas em música.</span></h2>
+          <p class="muted">
+            Comece do básico, desenvolva coordenação e evolua para grooves mais
+            complexos com trilhas organizadas por nível.
+          </p>
+          <div class="feature-list">
+            <div><b>01</b><span><strong>Fundamentos</strong> — postura, peças e tempo.</span></div>
+            <div><b>02</b><span><strong>Grooves</strong> — rock, pop, funk e reggae.</span></div>
+            <div><b>03</b><span><strong>Performance</strong> — viradas e dinâmica.</span></div>
+          </div>
+          <a class="btn btn-primary" href="#contato">Quero saber mais</a>
+        </div>
+
+        <aside class="lesson-panel">
+          <div class="panel-top"><span>PROGRESSO</span><span>72%</span></div>
+          <div class="progress"><span></span></div>
+          <div class="lesson-row active"><span>▶</span><div><strong>Groove Rock 01</strong><small>8 min • Iniciante</small></div><em>Concluído</em></div>
+          <div class="lesson-row"><span>▶</span><div><strong>Virada básica</strong><small>12 min • Iniciante</small></div><em>Próxima</em></div>
+          <div class="lesson-row"><span>▶</span><div><strong>Funk Groove</strong><small>18 min • Intermediário</small></div><em>Bloqueado</em></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="experimente">
+      <div class="container">
+        <div class="section-heading center">
+          <div>
+            <p class="eyebrow">INTERAÇÃO</p>
+            <h2>Monte sua <span>batida</span></h2>
+            <p>Teste um mini sequenciador visual. Cada botão representa uma parte da bateria.</p>
+          </div>
+        </div>
+
+        <div class="beatbox">
+          <div class="beat-head">
+            <div>
+              <strong>BEAT MACHINE</strong>
+              <span id="beatStatus">Pronto para tocar</span>
+            </div>
+            <button class="play-btn" id="playBeat">▶ Tocar</button>
+          </div>
+          <div class="pads" role="group" aria-label="Pads de bateria">
+            <button class="pad pad-kick" data-sound="kick"><span>●</span>Kick</button>
+            <button class="pad pad-snare" data-sound="snare"><span>◆</span>Snare</button>
+            <button class="pad pad-hat" data-sound="hat"><span>✦</span>Hi-Hat</button>
+            <button class="pad pad-tom" data-sound="tom"><span>▲</span>Tom</button>
+          </div>
+          <div class="steps" id="steps" aria-label="Sequência de batida">
+            <button></button><button></button><button></button><button></button>
+            <button></button><button></button><button></button><button></button>
+          </div>
+          <p class="tip">Dica: clique nos pads e depois em “Tocar” para ouvir uma sequência criada no navegador.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonial-section">
+      <div class="container">
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <blockquote>Ritmo não é só velocidade. É saber quando tocar, quando esperar e quando fazer a música respirar.</blockquote>
+          <p>— BeatLab • Escola de Bateria Instrumental</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">FALE COM A GENTE</p>
+          <h2>Pronto para dar o próximo <span>beat?</span></h2>
+          <p class="muted">Envie uma mensagem para conhecer os kits, aulas e experiências da BeatLab.</p>
+          <div class="contact-info">
+            <p>📍 Brasília — DF</p>
+            <p>📧 contato@beatlab.local</p>
+            <p>📱 (61) 99999-0000</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label>Nome<input type="text" name="nome" placeholder="Seu nome" required></label>
+          <label>E-mail<input type="email" name="email" placeholder="voce@email.com" required></label>
+          <label>Mensagem<textarea name="mensagem" rows="4" placeholder="Como podemos ajudar?" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Enviar mensagem</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>🥁 BeatLab</strong><span>Bateria Instrumental</span></div>
+      <p>Projeto acadêmico • HTML + CSS + JavaScript</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="cartModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <button class="close-modal" id="closeModal" aria-label="Fechar">×</button>
+      <h2 id="cartTitle">Seu carrinho</h2>
+      <div id="cartItems" class="cart-items"><p>Seu carrinho está vazio.</p></div>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button class="btn btn-primary full" id="checkoutButton">Finalizar pedido</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+
+<!-- LOGIN / CADASTRO -->
+<div id="loginOverlay" class="login-overlay">
+  <div class="login-card">
+    <button class="login-close" id="loginClose" aria-label="Fechar">×</button>
+    <div class="login-logo">🥁</div>
+    <h2 id="authTitle">Entrar na BeatLab</h2>
+    <p id="authSubtitle">Acesse sua conta para continuar.</p>
+
+    <form id="authForm">
+      <label for="authName" id="nameLabel" class="optional-field hidden">Nome</label>
+      <input id="authName" class="optional-field hidden" type="text" placeholder="Seu nome">
+
+      <label for="authEmail">E-mail</label>
+      <input id="authEmail" type="email" placeholder="seuemail@email.com" required>
+
+      <label for="authPassword">Senha</label>
+      <input id="authPassword" type="password" placeholder="Sua senha" minlength="4" required>
+
+      <button type="submit" class="auth-submit" id="authSubmit">Entrar</button>
+    </form>
+
+    <button class="auth-switch" id="authSwitch">Ainda não tenho conta</button>
+    <div id="authMessage" class="auth-message"></div>
+  </div>
+</div>
+
+<div id="accountBar" class="account-bar hidden">
+  <span>👤 <strong id="accountName">Usuário</strong></span>
+  <button id="logoutBtn">Sair</button>
+</div>
+
+</body>
+</html>
